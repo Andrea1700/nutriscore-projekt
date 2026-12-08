@@ -7,12 +7,9 @@ Eine Datenpipeline mit Open Food Facts
 |---|---|
 | **Modul** | Data Engineering HS26, ZHAW School of Management and Law |
 | **Leistungsnachweis** | Projektarbeit, Teil 1 (Abgabe 27.10.2026, 23:59 Uhr) |
-| **Gruppe** | [Vorname Nachname A] ([GitHub-Benutzername A]) · [Vorname Nachname B] ([GitHub-Benutzername B]) |
+| **Gruppe** | Cindy Sommer (cin614) · Andrea Brunetto (Andrea1700) |
 | **Dozierende** | Maria Rothstein, Dr. Václav Pechtor |
 | **Datenstand** | Snapshot vom 06.10.2026 |
-
-> **Hinweis zum Abgabe-Branch:** Der Branch `abgabe-teil1` hält den eingereichten Stand fest und wird nach dem
-> 27.10.2026 nicht mehr verändert. Die Weiterarbeit für Teil 2 erfolgt auf dem Branch `main`.
 
 ---
 
@@ -88,15 +85,19 @@ https://huggingface.co/datasets/openfoodfacts/product-database (Datei `food.parq
 *Contains data from Open Food Facts, available under the Open Database License (ODbL 1.0).*
 Lizenz: https://opendatacommons.org/licenses/odbl/1.0/
 
-### Vollständige Rohdaten
-Der Gesamtexport (`data/raw/off_food_2026-10-06.parquet`, mehrere GB) überschreitet die maximale Dateigrösse
-von GitHub und ist deshalb nicht im Repository enthalten.
+### Vollständige Daten
+Der Gesamtexport (`data/raw/off_food_2026-10-06.parquet`, mehrere GB) überschreitet die maximale
+Dateigrösse von GitHub und ist deshalb nicht im Repository enthalten.
 
-**Download der Rohdaten (Snapshot 06.10.2026):** [LINK ZU MS TEAMS / SHAREPOINT / WETRANSFER EINFÜGEN]
+**Alle Projektdaten (Snapshot 06.10.2026, ZHAW-OneDrive, Zugriff mit ZHAW-Login):**
+https://zhaw-my.sharepoint.com/:f:/r/personal/bruneand_students_zhaw_ch/Documents/Nutriscore-Projekt_data?d=w2a7c7987a81f472eace7b8b8632a76f5&csf=1&web=1&e=354ocW
 
-Die Datei unter `data/raw/` ablegen. Das Notebook erkennt sie und überspringt den Download.
-Ohne diese Datei lädt das Notebook automatisch den *aktuellen* Export herunter; dieser kann vom ausgewerteten
-Snapshot abweichen.
+Der Ordner enthält den vollständigen `data`-Ordner: Rohdaten (`raw/`), Bronze-Stufe (`bronze/`),
+DuckDB-Datenbank mit Silver- und Gold-Tabellen, Stichprobe (`sample/`) und Grafik.
+Zur Reproduktion den Ordner als `data/` in das Repository kopieren; das Notebook überspringt dann den Download.
+Die Datengrundlage der Analyse (alle Schweizer Produkte, Werte unverändert) liegt zusätzlich direkt im
+Repository unter `data/bronze/off_ch_2026-10-06.parquet`.
+
 
 ### Im Repository enthaltene Daten
 
