@@ -1,0 +1,2 @@
+gemessen_am,delta_dateien,delta_mb,voll_gb,bandbreite_mbit_s,bandbreite_quelle,t_voll_s,t_delta_s,verkuerzung,anteil_geaendert_ch
+2026-12-08T13:31:45+00:00,openfoodfacts_products_1796626025_1796712485.json.gz,78.6,7.91,29.3,gemessen,2315.41,24.38,0.9895,0.0038

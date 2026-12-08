@@ -1,0 +1,23 @@
+{
+  "modell": "Random Forest",
+  "trainiert_am": "2026-12-08T13:32:32+00:00",
+  "snapshot": "2026-10-06",
+  "merkmale": [
+    "energy_kcal",
+    "fat",
+    "saturated_fat",
+    "carbohydrates",
+    "sugars",
+    "fiber",
+    "proteins",
+    "salt"
+  ],
+  "zielvariable": "nova4 (NOVA-Gruppe 4)",
+  "trainingsdaten": 24149,
+  "schwelle": 0.5,
+  "f1_test": 0.874,
+  "f1_test_ki95": [
+    0.8652076886602896,
+    0.8832969016149762
+  ]
+}

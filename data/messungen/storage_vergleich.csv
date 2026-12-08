@@ -1,0 +1,4 @@
+,Abfragezeit [s],Dateigrösse [MB]
+CSV + pandas,0.24,14.8
+CSV + DuckDB,0.115,14.8
+Parquet + DuckDB,0.01,4.7
